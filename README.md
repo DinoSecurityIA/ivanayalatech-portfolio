@@ -1,89 +1,44 @@
-![Astro Sphere Lighthouse Score](_astrosphere.jpg)
+# Ivan Ayala — IT Portfolio
 
-Astro Sphere is a static, minimalist, lightweight, lightning fast portfolio and blog theme based on my personal website.
+Source repository for my professional IT portfolio, highlighting my experience in network administration, technical support, independent consulting, and infrastructure engineering.
 
-It is primarily Astro, Tailwind and Typescript, with a very small amount of SolidJS for stateful components.
+**Live website:** [ivanayalatech.com](https://ivanayalatech.com)
 
-## 🚀 Deploy your own
+## Technology Stack
 
-[![Deploy with Vercel](_deploy_vercel.svg)](https://vercel.com/new/clone?repository-url=https://github.com/markhorn-dev/astro-sphere)  [![Deploy with Netlify](_deploy_netlify.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/markhorn-dev/astro-sphere)
+- **Framework:** Astro, TypeScript, Tailwind CSS
+- **Hosting:** Cloudflare Workers Static Assets
+- **Source Control:** Git and GitHub
+- **Deployment:** Automated Cloudflare Git integration
+- **Content:** Markdown and MDX
+- **Domain Management:** Cloudflare DNS and Porkbun
 
-## 📋 Features
+## Infrastructure
 
-- ✅ 100/100 Lighthouse performance
-- ✅ Responsive
-- ✅ Accessible
-- ✅ SEO-friendly
-- ✅ Typesafe
-- ✅ Minimal style
-- ✅ Light/Dark Theme
-- ✅ Animated UI
-- ✅ Tailwind styling
-- ✅ Auto generated sitemap
-- ✅ Auto generated RSS Feed
-- ✅ Markdown support
-- ✅ MDX Support (components in your markdown)
-- ✅ Searchable content (posts and projects)
-- ✅ Code Blocks - copy to clipboard
+The website uses a static hosting architecture with automated builds and deployments.
 
-## 💯 Lighthouse score
-![Astro Sphere Lighthouse Score](_lighthouse.png)
+Changes committed to the production branch trigger Cloudflare's build pipeline. Astro generates static assets, which Wrangler deploys to Cloudflare Workers.
 
-## 🕊️ Lightweight
-All pages under 100kb (including fonts)
+The public website operates independently of my self-hosted homelab infrastructure.
 
-## ⚡︎ Fast
-Rendered in ~40ms on localhost
+## Featured Projects
 
-## 📄 Configuration
+- Virtualized Infrastructure, Storage & Disaster Recovery
+- Network Infrastructure, Security & Remote Access
+- Cloud Hosting, CI/CD & Automated Deployment
 
-The blog posts on the demo serve as the documentation and configuration.
+Each case study documents technical objectives, architecture, implementation, troubleshooting, validation, and lessons learned.
 
-## 💻 Commands
+## Local Development
 
-All commands are run from the root of the project, from a terminal:
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-Replace npm with your package manager of choice. `npm`, `pnpm`, `yarn`, `bun`, etc
+## Attribution
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run dev:network`     | Starts dev server on local network               |
-| `npm run sync`            | Generates TypeScript types for all Astro modules.|
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run preview:network` | Starts preview server on local network           |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-| `npm run lint`            | Run ESLint                                       |
-| `npm run lint:fix`        | Auto-fix ESLint issues                           |
+Built using the open-source [Astro Sphere](https://github.com/markhorn-dev/astro-sphere) template by Mark Horn.
 
-## 🗺️ Roadmap
-
-A few features I plan to implement
-- ⬜ Article Pages - Table of Contents
-- ⬜ Article Pages - Share on social media
-
-## ✨ Acknowledgement
-
-Theme inspired by [Paco Coursey](https://paco.me/), [Lee Robinson](https://leerob.io/) and [Hayden Bleasel](https://www.haydenbleasel.com/)
-
-
-## 🏛️ License
-
-MIT
-
-
-# 1.0.1 Update
-
-Added ability to run dev and preview on local network.
-added npm run dev:network
-added npm run preview:network
-
-Added slightly more particle density in both light and dark mode.
-
-Added subtle dark mode star and meteor animations.
-
-Removed eslint config
-
+The original template is provided under the MIT License. See [LICENSE](LICENSE) for attribution and license terms.
